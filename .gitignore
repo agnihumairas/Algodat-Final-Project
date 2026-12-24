@@ -1,0 +1,31 @@
+# Compiled class files
+*.class
+
+# Build and packaging output
+out/
+build/
+bin/
+dist/
+target/
+
+# Package files
+*.jar
+*.war
+*.ear
+
+# Logs
+*.log
+hs_err_pid*
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
